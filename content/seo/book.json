@@ -1,0 +1,26 @@
+{
+  "title": "Book a Site Visit or Installation — Lumen & Latch, Dhaka",
+  "description": "Book a free site survey or an installation slot in Dhaka. Your saved setup, device count and indicative total come with you, and the request is sent to the studio on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1200&q=72&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Book a site visit — Lumen & Latch",
+    "description": "Free site survey inside covered Dhaka zones. Send your setup on WhatsApp with a reference ID.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0C1116\">"
+  ]
+}

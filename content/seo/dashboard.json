@@ -1,0 +1,26 @@
+{
+  "title": "Demo Dashboard (Simulation) — Lumen & Latch",
+  "description": "An interactive simulation of a smart home dashboard: room cards, device toggles, a scene switcher and an illustrative energy ring. Not connected to any real home, device or cloud account.",
+  "canonical": null,
+  "robots": {
+    "index": false,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1648415198825-7c805bfa043e?w=1200&q=72&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Demo Dashboard — simulation only | Lumen & Latch",
+    "description": "A simulation of a smart home dashboard. No devices, accounts or cloud services are involved.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0C1116\">"
+  ]
+}

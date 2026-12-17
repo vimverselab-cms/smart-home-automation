@@ -1,0 +1,53 @@
+{
+  "links": [
+    {
+      "text": "Book",
+      "href": "/book",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Configure",
+      "href": "/configure",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Dashboard",
+      "href": "/dashboard",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Device",
+      "href": "/device",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Policy",
+      "href": "/policy",
+      "target": null,
+      "rel": null,
+      "title": null
+    }
+  ],
+  "cta": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

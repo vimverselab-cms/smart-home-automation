@@ -1,0 +1,32 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link2": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Configurator",
+  "text2": "Build your rooms.",
+  "text3": "Add rooms, adjust device counts and watch the indicative total. Nothing is charged and no account is created.",
+  "text4": "Save setup",
+  "text5": "Start over",
+  "text6": "Add a room",
+  "text7": "You have reached the",
+  "text8": "8",
+  "text9": "-room limit. Remove a room to add another, or send this plan and we will discuss the rest on site.",
+  "text10": "How this number is built",
+  "text11": "Device prices are listed per unit. Installation is estimated per point plus hub setup, and a minimum job of",
+  "text12": "applies. The survey inside covered zones is free. The online figure is indicative until we confirm wiring, switch-box depth and curtain lengths on site.",
+  "text13": "Compatibility varies by model. We confirm the exact devices at the site visit — we do not claim compatibility with a named brand ecosystem.",
+  "text14": "0 rooms · 0 devices",
+  "text15": "৳0",
+  "text16": "Continue"
+}

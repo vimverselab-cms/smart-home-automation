@@ -1,0 +1,23 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link2": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Policies",
+  "text2": "Policies, in plain language.",
+  "text3": "No legal boilerplate you need a lawyer for. These are the working terms of this demo theme and of a typical installation — edit them to match your own studio before you sell.",
+  "text4": "Last updated",
+  "text5": "December 2026",
+  "text6": "This is a demo theme, not legal advice.",
+  "text7": "Replace placeholder contact details, warranty periods and fees with your own before publishing. Nothing here creates a contract until the studio confirms a booking in writing."
+}

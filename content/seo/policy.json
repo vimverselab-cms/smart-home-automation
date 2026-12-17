@@ -1,0 +1,26 @@
+{
+  "title": "Privacy, Terms, Installation & Warranty — Lumen & Latch",
+  "description": "Plain-language policies for the Lumen & Latch smart home studio: privacy, terms of service, installation and warranty, returns and refunds, zone visit fees and the demo dashboard disclaimer.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1772208392480-2ad69429769a?w=1200&q=72&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Policies — Lumen & Latch",
+    "description": "Privacy, terms, installation and warranty, refunds, zone fees and the demo dashboard disclaimer, in plain language.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0C1116\">"
+  ]
+}

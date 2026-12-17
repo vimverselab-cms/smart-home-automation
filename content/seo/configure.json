@@ -1,0 +1,26 @@
+{
+  "title": "Room Configurator — build your smart home quote | Lumen & Latch",
+  "description": "Pick your rooms, add smart switches, curtains, sensors and locks, and watch an indicative quote update live. Flags a missing hub, shows installation and sends the whole setup on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1772208392480-2ad69429769a?w=1200&q=72&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Room Configurator — Lumen & Latch",
+    "description": "Build a smart home setup room by room and see an indicative price in 60 seconds. No account, no payment.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0C1116\">"
+  ]
+}

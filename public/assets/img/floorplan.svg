@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="Floor plan of a three-room flat">
+  <title>Three-room flat floor plan</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#B9B6A9" stroke-width=".5" opacity=".35"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="620" fill="url(#grid)"/>
+
+  <g id="plan-rooms">
+    <rect class="room" data-room-shape="living" x="60" y="60" width="330" height="250" rx="3"/>
+    <text class="room-label" x="76" y="82">LIVING</text>
+
+    <rect class="room" data-room-shape="bedroom" x="420" y="60" width="250" height="180" rx="3"/>
+    <text class="room-label" x="436" y="82">BEDROOM</text>
+
+    <rect class="room" data-room-shape="kitchen" x="60" y="340" width="200" height="220" rx="3"/>
+    <text class="room-label" x="76" y="362">KITCHEN</text>
+
+    <rect class="room" data-room-shape="bathroom" x="290" y="340" width="120" height="220" rx="3"/>
+    <text class="room-label" x="302" y="362">BATH</text>
+
+    <rect class="room" data-room-shape="balcony" x="440" y="270" width="140" height="290" rx="3"/>
+    <text class="room-label" x="452" y="292">BALCONY</text>
+
+    <rect class="room" data-room-shape="office" x="610" y="270" width="230" height="290" rx="3"/>
+    <text class="room-label" x="626" y="292">OFFICE</text>
+  </g>
+
+  <g class="fixture" aria-hidden="true">
+    <rect x="86" y="110" width="120" height="52" rx="4"/>
+    <rect x="86" y="180" width="90" height="34" rx="3"/>
+    <circle cx="300" cy="140" r="20"/>
+    <rect x="452" y="96" width="86" height="60" rx="3"/>
+    <rect x="86" y="470" width="70" height="26" rx="2"/>
+    <rect x="176" y="400" width="26" height="70" rx="2"/>
+    <rect x="310" y="400" width="20" height="30" rx="2"/>
+    <rect x="640" y="330" width="140" height="60" rx="3"/>
+    <circle cx="700" cy="440" r="30"/>
+  </g>
+
+  <g class="door" aria-hidden="true">
+    <path d="M330 200v60"/>
+    <path d="M420 160h-40"/>
+    <path d="M240 340v-40"/>
+    <path d="M290 430h-30"/>
+    <path d="M440 400h30"/>
+  </g>
+
+  <g class="dim" aria-hidden="true" stroke-dasharray="3 4">
+    <path d="M60 26h330M60 20v12M390 20v12"/>
+    <path d="M840 60v250M834 60h12M834 310h12"/>
+  </g>
+  <text x="225" y="18" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#8A9499" letter-spacing="1">6.4 m</text>
+  <text x="866" y="190" font-family="JetBrains Mono, monospace" font-size="9" fill="#8A9499" letter-spacing="1" transform="rotate(90 866 190)">4.7 m</text>
+
+  <g aria-hidden="true" opacity=".8">
+    <circle cx="770" cy="128" r="3" fill="#C08A3C"/>
+    <path d="M770 131v18" stroke="#C08A3C" stroke-width="1"/>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+{
+  "title": "Lumen & Latch — Smart Home Automation Studio, Dhaka",
+  "description": "Plan smart switches, curtains, sensors, locks and scenes room by room in Dhaka. See an indicative quote instantly, then book a site visit. Installed and explained.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1772208392480-2ad69429769a?w=1200&q=72&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Lumen & Latch — Smart Home Automation Studio, Dhaka",
+    "description": "Configure your rooms, see an indicative price in 60 seconds, and book a site visit. Smart switches, curtains, sensors, locks and scenes for Dhaka flats.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "HomeAndConstructionBusiness",
+        "name": "Lumen &amp; Latch Smart Home Studio",
+        "description": "Smart home automation planning and installation studio in Dhaka, Bangladesh.",
+        "url": "https://example.com/",
+        "telephone": "+8801711223344",
+        "priceRange": "৳৳",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "House 42, Road 11, Block C, Banani",
+          "addressLocality": "Dhaka",
+          "postalCode": "1213",
+          "addressCountry": "BD"
+        },
+        "areaServed": [
+          "Gulshan",
+          "Banani",
+          "Baridhara",
+          "Dhanmondi",
+          "Mohammadpur",
+          "Uttara",
+          "Bashundhara",
+          "Mirpur",
+          "Tejgaon"
+        ],
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "10:00",
+          "closes": "19:00"
+        }
+      },
+      {
+        "@type": "Service",
+        "serviceType": "Smart home automation installation",
+        "provider": {
+          "@type": "HomeAndConstructionBusiness",
+          "name": "Lumen &amp; Latch Smart Home Studio"
+        },
+        "areaServed": "Dhaka, Bangladesh",
+        "description": "Room-by-room smart switch, curtain, sensor, lock, camera and scene installation with a site survey and handover walkthrough."
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0C1116\">"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "name": "Lumen & Latch",
+  "siteUrl": "",
+  "contentDir": "content",
+  "blocksDir": "src/blocks"
+}

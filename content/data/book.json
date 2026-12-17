@@ -1,0 +1,19 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link2": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Book a visit",
+  "text2": "Book a site visit.",
+  "text3": "A survey inside our covered Dhaka zones is free. We check the wiring, switch boxes and Wi-Fi, then confirm the scope and the final quote before any work starts."
+}

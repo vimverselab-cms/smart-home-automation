@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="Placeholder: photograph unavailable">
+  <rect width="480" height="320" fill="#F0EEE8"/>
+  <g stroke="#C9C7BC" stroke-width="1" opacity=".7">
+    <path d="M0 40h480M0 80h480M0 120h480M0 160h480M0 200h480M0 240h480M0 280h480"/>
+    <path d="M40 0v320M80 0v320M120 0v320M160 0v320M200 0v320M240 0v320M280 0v320M320 0v320M360 0v320M400 0v320M440 0v320"/>
+  </g>
+  <rect x="150" y="96" width="180" height="120" fill="none" stroke="#8B9499" stroke-width="1.6"/>
+  <path d="M150 96l40-28h180l-40 28M330 96l40-28v120l-40 28" fill="none" stroke="#8B9499" stroke-width="1.2" opacity=".55"/>
+  <circle cx="240" cy="156" r="15" fill="none" stroke="#C08A3C" stroke-width="1.6"/>
+  <path d="M240 141v30M225 156h30" stroke="#C08A3C" stroke-width="1.2" opacity=".5"/>
+  <text x="240" y="248" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="2.5" fill="#6B767B">PHOTO UNAVAILABLE</text>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link2": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Devices",
+    "href": "/#devices",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Device",
+  "text2": "Device",
+  "text3": "Loading device…",
+  "text4": "Pairs well with",
+  "text5": "Related devices"
+}

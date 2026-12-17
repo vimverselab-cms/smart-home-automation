@@ -1,0 +1,85 @@
+---
+// Migrated from policy.html. Texts, links and images live in content/data/policy.json.
+import data from '../../content/data/policy.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/policy.json"
+  theme={{
+    lang: "en",
+    htmlAttrs: {"class":"dark"},
+    bodyAttrs: {"data-page":"policy"},
+    styles: ["https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Bengali:wght@400;500&display=swap","/assets/css/style.css","/assets/css/components.css","/assets/css/pages.css","/theme-bridge.css"],
+  }}
+>
+  <Fragment slot="head">
+    <script is:inline>
+  (function () {
+    try {
+      var saved = JSON.parse(localStorage.getItem('sh.theme.v1') || 'null');
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.classList.toggle('dark', !!dark);
+      document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+    } catch (e) {}
+  })();
+</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline>
+  tailwind.config = { darkMode: 'class', theme: { extend: {
+    colors: { bg:'var(--bg)', surface:'var(--surface)', ink:'var(--text)', muted:'var(--muted)', line:'var(--border)', amber:'var(--accent)' },
+    fontFamily: { sans:['Inter','sans-serif'], display:['Sora','sans-serif'], mono:['JetBrains Mono','monospace'] }
+  } } };
+</script>
+  </Fragment>
+
+<a {...cms.field('link1', 'link', { class: "skip-link" })}><span data-cms-text>{cms.text('link1.text')}</span></a>
+<header class="site-header" data-shell-header=""></header>
+<div data-shell-menu=""></div>
+
+<main id="main">
+  <div class="page-hero">
+    <div class="shell">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a {...cms.field('link2', 'link')}><span data-cms-text>{cms.text('link2.text')}</span></a><span class="sep">/</span><span {...cms.field('text1', 'text')}>{cms.text('text1')}</span>
+      </nav>
+      <h1 style="font-size:clamp(1.7rem,1.2rem+2vw,2.7rem)" {...cms.field('text2', 'text')}>{cms.text('text2')}</h1>
+      <p style="margin-top:8px;max-width:64ch" {...cms.field('text3', 'text', { class: "lede" })}>{cms.text('text3')}</p>
+      <p class="updated" style="margin-top:10px"><span {...cms.field('text4', 'text')}>{cms.text('text4')}</span> <span id="policyDate" {...cms.field('text5', 'text')}>{cms.text('text5')}</span></p>
+    </div>
+  </div>
+
+  <section class="section section--tight">
+    <div class="shell">
+      <div class="policy-layout">
+        <nav class="policy-nav" id="policyNav" role="tablist" aria-label="Policy sections" aria-orientation="vertical"></nav>
+        <div>
+          <div class="callout" style="margin-bottom:18px">
+            <strong style="color:var(--text)" {...cms.field('text6', 'text')}>{cms.text('text6')}</strong>
+            <span {...cms.field('text7', 'text')}>{cms.text('text7')}</span>
+          </div>
+          <div class="policy-body" id="policyBody" role="tabpanel" tabindex="-1"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" data-shell-footer=""></footer>
+<div id="toasts" class="toast-stack" role="status" aria-live="polite"></div>
+
+<script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/data2.js"></script>
+<script is:inline src="/assets/js/quote.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/shell.js"></script>
+<script is:inline src="/assets/js/policy.js"></script>
+
+
+
+</BaseLayout>

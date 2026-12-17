@@ -1,0 +1,127 @@
+---
+// Migrated from configure.html. Texts, links and images live in content/data/configure.json.
+import data from '../../content/data/configure.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/configure.json"
+  theme={{
+    lang: "en",
+    htmlAttrs: {"class":"dark"},
+    bodyAttrs: {"data-page":"configure"},
+    styles: ["https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Bengali:wght@400;500&display=swap","/assets/css/style.css","/assets/css/components.css","/assets/css/pages.css","/theme-bridge.css"],
+  }}
+>
+  <Fragment slot="head">
+    <script is:inline>
+  (function () {
+    try {
+      var saved = JSON.parse(localStorage.getItem('sh.theme.v1') || 'null');
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.classList.toggle('dark', !!dark);
+      document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+    } catch (e) {}
+  })();
+</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline>
+  tailwind.config = { darkMode: 'class', theme: { extend: {
+    colors: { bg:'var(--bg)', surface:'var(--surface)', ink:'var(--text)', muted:'var(--muted)', line:'var(--border)', amber:'var(--accent)' },
+    fontFamily: { sans:['Inter','sans-serif'], display:['Sora','sans-serif'], mono:['JetBrains Mono','monospace'] }
+  } } };
+</script>
+  </Fragment>
+
+<a {...cms.field('link1', 'link', { class: "skip-link" })}><span data-cms-text>{cms.text('link1.text')}</span></a>
+<header class="site-header" data-shell-header=""></header>
+<div data-shell-menu=""></div>
+
+<main id="main">
+  <div class="page-hero">
+    <div class="shell">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a {...cms.field('link2', 'link')}><span data-cms-text>{cms.text('link2.text')}</span></a><span class="sep">/</span><span {...cms.field('text1', 'text')}>{cms.text('text1')}</span>
+      </nav>
+      <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between">
+        <div style="max-width:600px">
+          <h1 style="font-size:clamp(1.7rem,1.2rem+2vw,2.7rem)" {...cms.field('text2', 'text')}>{cms.text('text2')}</h1>
+          <p style="margin-top:8px" {...cms.field('text3', 'text', { class: "lede" })}>{cms.text('text3')}</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn btn--ghost btn--sm" type="button" id="btnSave" data-save="">
+            <i data-lucide="hard-drive-download"></i> <span {...cms.field('text4', 'text')}>{cms.text('text4')}</span> </button>
+          <button class="btn btn--danger btn--sm" type="button" id="btnStartOver">
+            <i data-lucide="rotate-ccw"></i> <span {...cms.field('text5', 'text')}>{cms.text('text5')}</span> </button>
+        </div>
+      </div>
+      <div id="restoreBanner" hidden="" style="margin-top:16px"></div>
+    </div>
+  </div>
+
+  <section class="section section--tight" style="padding-top:clamp(20px,2.4vw,32px)">
+    <div class="shell">
+      <div class="config-grid">
+        
+        <div>
+          <div id="roomsHost"></div>
+
+          <div class="panel panel--flat" style="padding:14px;margin-top:6px">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap">
+              <span style="font-size:.62rem" {...cms.field('text6', 'text', { class: "eyebrow" })}>{cms.text('text6')}</span>
+              <span class="mono" id="roomCounter" style="font-size:.62rem;color:var(--muted)"></span>
+            </div>
+            <div class="add-room-bar" id="addRoomBar"></div>
+            <p id="roomLimitNote" hidden="" style="font-size:.7rem;color:var(--accent);margin-top:9px;display:flex;gap:6px;align-items:flex-start">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="flex:none;margin-top:2px"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v.01M11 12h1v5h1"></path></svg>
+              <span><span {...cms.field('text7', 'text')}>{cms.text('text7')}</span> <span id="limitRooms" {...cms.field('text8', 'text')}>{cms.text('text8')}</span><span {...cms.field('text9', 'text')}>{cms.text('text9')}</span></span>
+            </p>
+          </div>
+
+          <div class="scene-summary" style="margin-top:14px" id="sceneSummary"></div>
+
+          <div class="panel" style="margin-top:14px;padding:14px 16px">
+            <div style="display:flex;align-items:flex-start;gap:10px">
+              <span class="empty-icon" style="width:30px;height:30px;flex:none" aria-hidden="true"><i data-lucide="info"></i></span>
+              <div style="display:grid;gap:6px">
+                <strong style="font-size:.84rem" {...cms.field('text10', 'text')}>{cms.text('text10')}</strong>
+                <p style="font-size:.76rem;color:var(--muted);line-height:1.6"><span {...cms.field('text11', 'text')}>{cms.text('text11')}</span> <span class="mono" id="minJobText"></span> <span {...cms.field('text12', 'text')}>{cms.text('text12')}</span></p>
+                <p style="font-size:.76rem;color:var(--muted);line-height:1.6" {...cms.field('text13', 'text')}>{cms.text('text13')}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        
+        <aside id="quoteHost" aria-label="Live quote"></aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="mobile-bar" id="mobileBar" aria-live="polite">
+  <div style="min-width:0">
+    <div id="mbMeta" {...cms.field('text14', 'text', { class: "mb-meta" })}>{cms.text('text14')}</div>
+    <div id="mbTotal" {...cms.field('text15', 'text', { class: "mb-total" })}>{cms.text('text15')}</div>
+  </div>
+  <button type="button" id="mbContinue" style="margin-left:auto" {...cms.field('text16', 'text', { class: "btn btn--primary" })}>{cms.text('text16')}</button>
+</div>
+
+<footer class="site-footer" data-shell-footer=""></footer>
+<div id="toasts" class="toast-stack" role="status" aria-live="polite"></div>
+
+<script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/data2.js"></script>
+<script is:inline src="/assets/js/quote.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/shell.js"></script>
+<script is:inline src="/assets/js/configure.js"></script>
+
+
+
+</BaseLayout>
